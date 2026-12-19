@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "vellumli",
+  "version": "${version}",
+  "provides": ["patchouli"],
+  "name": "Vellumli",
+  "description": "An accessible, data-driven, dependency-free in-game documentation mod for Minecraft, letting modders and pack makers build guidebooks without writing Java.",
+  "authors": [
+    "Stalking Dragons"
+  ],
+  "contributors": [
+    "Vazkii (original Patchouli)",
+    "williewillus (original Patchouli)"
+  ],
+  "contact": {},
+  "license": "CC-BY-NC-SA-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.skd.vellumli.fabric.VellumliFabric"
+    ],
+    "client": [
+      "com.skd.vellumli.fabric.client.VellumliFabricClient"
+    ]
+  },
+  "mixins": [
+    "vellumli.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "jei": "*"
+  },
+  "custom": {
+    "credits": "Fork of Patchouli by Vazkii and williewillus"
+  }
+}
