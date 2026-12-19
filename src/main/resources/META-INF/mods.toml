@@ -1,0 +1,57 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="${issue_tracker}"
+
+[[mixins]]
+config = "vellumli.mixins.json"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+# logoFile="assets/${mod_id}/icon.png"
+authors="${mod_authors}"
+credits="Fork of Patchouli by Vazkii and williewillus (github.com/VazkiiMods/Patchouli), licensed CC BY-NC-SA 3.0. Not affiliated with or endorsed by the Patchouli authors."
+description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Patchouli compatibility layer. Some mods require or check for the mod id "patchouli" and call
+# vazkii.patchouli.api.PatchouliAPI. This second mod entry makes them work on top of Vellumli.
+# It cannot coexist with the real Patchouli (same mod id): install either Patchouli or Vellumli.
+[[mods]]
+modId="patchouli"
+version="26.1-94"
+displayName="${mod_name} (Patchouli compatibility)"
+authors="stalking-dragons"
+credits="Patchouli compatibility layer provided by ${mod_name}, a fork of Patchouli by Vazkii and williewillus, licensed CC BY-NC-SA 3.0. Not the real Patchouli mod."
+description='''
+Patchouli compatibility layer provided by ${mod_name}. Not the real Patchouli mod; do not install it together with the real Patchouli.
+'''
+
+[[dependencies.patchouli]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.patchouli]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
